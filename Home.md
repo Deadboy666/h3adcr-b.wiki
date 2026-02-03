@@ -3,6 +3,7 @@ Welcome to the h3adcr-b wiki!
 
 ## How To Uninstall Headcrab
 Step 1. Exit Out Of Steam Then Run This.
+
 **Native Install**:
 ```
 rm ~/.steam/steam/steam.cfg
