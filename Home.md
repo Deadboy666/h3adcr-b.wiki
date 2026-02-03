@@ -13,7 +13,7 @@ rm ~/.var/app/com.valvesoftware.Steam/.steam/steam/steam.cfg
 ```
 Then Reopen Steam And The Client Will Revert Back To Normal.
 
-## How To Force A Client Install On Native Installs.
+## How To Force A Client Update On Native Installs.
 Step1. Exit Steam Then Run Theese Commands
 ```
 rm ~/.steam/steam/package/*
