@@ -20,7 +20,7 @@ Step1. Exit Steam Then Run Theese Commands
 rm ~/.steam/steam/package/*
 ```
 ```
-echo "tempfile" > ~/.steam/steam/package/tempfile.txt
+echo "headcrab" > ~/.steam/steam/package/headcrab.txt
 ```
 ```
 steam -headcrab
