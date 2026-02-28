@@ -33,6 +33,7 @@ Then Reopen Steam And The Client Will Revert Back To Normal.
 
 * Then Go Into Accela If You Have It Installed Go To Intergrations.
 - Disable SLSsteam-intergration (The Config Toggle Still Works)
+- Use Download To Steam libraries Option Instead.
 - Press OK To Apply The Changes Exit Accela.
 
 * Now Repatch With Headcrab
