@@ -22,7 +22,7 @@ steam -headcrab
 ## Fix A Broken Install From Downloader Apps.
 
 * First We Gotta Reset The Client By Returning To A Vanilla State.
-## How To Uninstall Headcrab
+Uninstall Headcrab
 Step 1. Exit Out Of Steam Then Run This.
 ```
 curl -fsSL "https://raw.githubusercontent.com/Deadboy666/h3adcr-b/refs/heads/main/reset2vanilla.sh" | bash
