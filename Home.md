@@ -8,17 +8,6 @@ curl -fsSL "https://raw.githubusercontent.com/Deadboy666/h3adcr-b/refs/heads/mai
 ```
 Then Reopen Steam And The Client Will Revert Back To Normal.
 
-## How To Force A Client Update On Native Installs.
-Step1. Exit Steam Then Run Theese Commands
-```
-rm ~/.steam/steam/package/*
-```
-```
-echo "headcrab" > ~/.steam/steam/package/headcrab.txt
-```
-```
-steam -headcrab
-```
 ## Fix A Broken Install From Downloader Apps.
 
 * First We Gotta Reset The Client By Returning To A Vanilla State.
