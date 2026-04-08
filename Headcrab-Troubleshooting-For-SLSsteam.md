@@ -8,7 +8,7 @@ cat ~/.SLSsteam.log
 cat ~/.var/app/com.valvesoftware.Steam/.SLSsteam.log
 ```
 
-## Editing The Config
+## Finding The Config Directory.
   
   * * First Navigate To Your SLSsteam config folder
 
