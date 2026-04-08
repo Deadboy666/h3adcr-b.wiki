@@ -14,7 +14,7 @@ cat ~/.var/app/com.valvesoftware.Steam/.SLSsteam.log
 
 **Flatpak_DIR**
 ```
-cd ~/.var/app/com.valvesoftware.Steam/.config/SLSsteam
+cd ~/.var/app/com.valvesoftware.Steam/.config/SLSsteam/
 ```
 **Regular_DIR**
 ```
