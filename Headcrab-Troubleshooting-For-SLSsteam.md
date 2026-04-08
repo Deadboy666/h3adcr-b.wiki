@@ -45,7 +45,7 @@ sed -i "s/^PlayNotOwnedGames:.*/PlayNotOwnedGames: yes/" config.yaml
 sed -i "s/^PlayNotOwnedGames:.*/PlayNotOwnedGames: no/" config.yaml
 ```
 
-**Notifications**
+**Notifications:**
 * Enable Notifications (Shows SLS Loading And Notifies, Slows Down Wayland Gamescope Switching.)
 ```
 sed -i "s/^Notifications:.*/Notifications: yes/" config.yaml
