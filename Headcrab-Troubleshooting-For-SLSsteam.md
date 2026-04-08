@@ -20,3 +20,17 @@ cd ~/.var/app/com.valvesoftware.Steam/.config/SLSsteam/
 ```
 cd ~/.config/SLSsteam/
 ```
+
+## Editing The Config.
+
+**Safemode** **(Dont Do This On Deck)**
+ 
+* Disable SafeMode
+```
+sed -i "s/^SafeMode:.*/SafeMode: no/" config.yaml
+```
+* Enable SafeMode
+```
+sed -i "s/^SafeMode:.*/SafeMode: yes/" config.yaml
+```
+ 
