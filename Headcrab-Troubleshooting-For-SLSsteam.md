@@ -25,7 +25,7 @@ cd ~/.config/SLSsteam/
 
 **SafeMode:**
 
-* Enable SafeMode (Default Behavior For Headcrab.)
+* Enable SafeMode (Default Behavior For H3adcr-b.)
 ```
 sed -i "s/^SafeMode:.*/SafeMode: yes/" config.yaml
 ``` 
@@ -34,5 +34,18 @@ sed -i "s/^SafeMode:.*/SafeMode: yes/" config.yaml
 ```
 sed -i "s/^SafeMode:.*/SafeMode: no/" config.yaml
 ```
+
+**PlayNotOwnedGames:**
+* Enable PNOG (May Have A SideEffect Of Showing Extra Games Default Behavior In Headcrab.)
+```
+sed -i "s/^PlayNotOwnedGames:.*/PlayNotOwnedGames: yes/" config.yaml
+```
+* Disable PNOG (Best For 3rd Party Downloaders)
+```
+sed -i "s/^PlayNotOwnedGames:.*/PlayNotOwnedGames: no/" config.yaml
+```
+
+
+
 
  
