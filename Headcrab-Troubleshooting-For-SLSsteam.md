@@ -23,14 +23,16 @@ cd ~/.config/SLSsteam/
 
 ## Editing The Config.
 
-**Safemode** **(Dont Do This On Deck)**
- 
-* Disable SafeMode
+**SafeMode:**
+
+* Enable SafeMode (Default Behavior For Headcrab.)
+```
+sed -i "s/^SafeMode:.*/SafeMode: yes/" config.yaml
+``` 
+
+* Disable SafeMode (Dont Do This For Atomic/Steamos Like Distros.)
 ```
 sed -i "s/^SafeMode:.*/SafeMode: no/" config.yaml
 ```
-* Enable SafeMode
-```
-sed -i "s/^SafeMode:.*/SafeMode: yes/" config.yaml
-```
+
  
