@@ -54,7 +54,7 @@ sed -i "s/^Notifications:.*/Notifications: yes/" config.yaml
 ```
 sed -i "s/^NotifyInit:.*/NotifyInit: no/" config.yaml
 ```
-* Enable SLSloading Notification (Shows SLSsteam Loaded Notif* Hangs On Distros Using Wayland As Default.)
+* Enable SLSloading Notification (Shows SLSsteam Loaded Notif* *Hangs On Distros Using Wayland As Default.*)
 ```
 sed -i "s/^NotifyInit:.*/NotifyInit: yes/" config.yaml
 ```
