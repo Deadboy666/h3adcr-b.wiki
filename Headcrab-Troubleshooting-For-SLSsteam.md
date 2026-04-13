@@ -46,14 +46,19 @@ sed -i "s/^PlayNotOwnedGames:.*/PlayNotOwnedGames: no/" config.yaml
 ```
 
 **Notifications:**
-* Enable Notifications (Shows SLS Loading And Notifies, Slows Down Wayland Gamescope Switching.)
+* Enable Notifications (Notifications For SLSsteam Missing Config Entries.)
 ```
 sed -i "s/^Notifications:.*/Notifications: yes/" config.yaml
 ```
-* Disable Notifications (Default Behaviour In The Latest Headcrab, Faster Gamemode Loading From Wayland.)
+* Disable Notification Of SLSloading (Faster Gamemode Loading From Wayland.)
 ```
-sed -i "s/^Notifications:.*/Notifications: no/" config.yaml
+sed -i "s/^NotifyInit:.*/NotifyInit: no/" config.yaml
 ```
+* Enable SLSloading Notification (Shows SLSsteam Loaded Notif* Hangs On Distros Using Wayland As Default.)
+```
+sed -i "s/^NotifyInit:.*/NotifyInit: yes/" config.yaml
+```
+
 
 
 
