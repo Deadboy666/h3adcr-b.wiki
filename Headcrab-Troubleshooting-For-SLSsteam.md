@@ -50,7 +50,7 @@ sed -i "s/^PlayNotOwnedGames:.*/PlayNotOwnedGames: no/" config.yaml
 ```
 sed -i "s/^Notifications:.*/Notifications: yes/" config.yaml
 ```
-* Disable Notification Of SLSloading (Faster Gamemode Loading From Wayland.)
+* Disable SLSloading Notification (Faster Gamemode Loading From Wayland.)
 ```
 sed -i "s/^NotifyInit:.*/NotifyInit: no/" config.yaml
 ```
