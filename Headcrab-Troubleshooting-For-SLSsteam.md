@@ -58,7 +58,7 @@ sed -i "s/^NotifyInit:.*/NotifyInit: no/" config.yaml
 ```
 sed -i "s/^NotifyInit:.*/NotifyInit: yes/" config.yaml
 ```
-## Missing Config Options
+## Missing Config Options.
 
 Config Error "Missing GameStatus"
 ```
