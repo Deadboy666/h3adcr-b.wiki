@@ -59,6 +59,13 @@ sed -i "s/^NotifyInit:.*/NotifyInit: no/" config.yaml
 sed -i "s/^NotifyInit:.*/NotifyInit: yes/" config.yaml
 ```
 ## Missing Config Options.
+First Find Your SLSsteam Config Directory.
+
+Then Open The config.yaml In Your Preferred Text Editor Of Choice.
+
+Then Copy The Section Of What The Notification Error Is When You Have Steam Open.
+
+In A New Line. 
 
 Config Error "Missing GameStatus"
 ```
