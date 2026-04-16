@@ -20,7 +20,7 @@ cd ~/.var/app/com.valvesoftware.Steam/.config/SLSsteam/
 ```
 cd ~/.config/SLSsteam/
 ```
-## Using Original Config "So Headcrab Doesnt Overwrite It".
+## Using Original Config. *Prevents Headcrab From Overwriting User Settings*
 ```
 echo "" &> .headcrabd
 ```
