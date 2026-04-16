@@ -65,7 +65,7 @@ Then Open The config.yaml In Your Preferred Text Editor Of Choice.
 
 Then Copy The Section Of What The Notification Error Is When You Have Steam Open.
 
-In A New Line. 
+In A New Line Then Save Your Changes And Restart Steam.
 
 Config Error "Missing GameStatus"
 ```
