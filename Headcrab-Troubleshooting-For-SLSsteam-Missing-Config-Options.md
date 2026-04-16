@@ -1,0 +1,25 @@
+```
+#Custom ingame statuses. Set AppId to 0 to disable
+IdleStatus:
+  AppId: 0
+  Title: ""
+
+UnownedStatus:
+  AppId: 0
+  Title: ""
+```
+```
+#Override game titles. Only works with owned appIds! For injected appIds use either UnownedStatus or combine them with FakeAppIds
+GameTitles:
+```
+```
+#Override purchase time stamps
+SubscriptionTimestamps:
+```
+```
+#Changes your account's E-Mail clientsided. Leave blank to disable
+FakeEmail: ""
+
+#Changes your wallet's balance clientsidedly. 0 to turn off
+FakeWalletBalance: 0
+```
