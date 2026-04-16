@@ -1,3 +1,4 @@
+Config Error "Missing GameStatus"
 ```
 #Custom ingame statuses. Set AppId to 0 to disable
 IdleStatus:
@@ -18,6 +19,7 @@ Config Error "Issues during config loading encountered! Missing key(s)"
 #Override purchase time stamps
 SubscriptionTimestamps:
 ```
+Config Error "Missing FakeEmail/FakeWallet"
 ```
 #Changes your account's E-Mail clientsided. Leave blank to disable
 FakeEmail: ""
