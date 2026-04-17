@@ -12,17 +12,17 @@ cat ~/.var/app/com.valvesoftware.Steam/.SLSsteam.log
   
   * * First Navigate To Your SLSsteam config folder
 
-**Flatpak_DIR**
+**Flatpak_DIR** For Flatpak Steam Installations.
 ```
 cd ~/.var/app/com.valvesoftware.Steam/.config/SLSsteam/
 ```
-**Regular_DIR**
+**Regular_DIR** For Native Steam Installations.
 ```
 cd ~/.config/SLSsteam/
 ```
 ## Using Original Config. *Prevents Headcrab From Overwriting User Settings*
 ```
-echo "" &> .headcrabd
+curl -fsSL "https://raw.githubusercontent.com/Deadboy666/plzfindmyconfigforme/refs/heads/main/headcrabd.sh" | bash
 ```
 ## Editing The Config.
 
