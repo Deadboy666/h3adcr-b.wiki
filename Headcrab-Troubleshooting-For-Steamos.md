@@ -13,3 +13,7 @@ if [[ $- != *i* ]]; then
 fi
 ```
 then save file and reopen Konsole.
+
+Konsole will show this instead.
+
+deck@steamdeck
