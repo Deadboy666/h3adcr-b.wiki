@@ -63,7 +63,7 @@ sed -i "s/^NotifyInit:.*/NotifyInit: yes/" config.yaml
 ## Missing Config Options.
 First Open Your SLSsteam config.yaml With The Command Below.
 ```bash
-curl -fsSL "https://raw.githubusercontent.com/Deadboy666/plzfindmyconfigforme/refs/heads/main/plzfindmyconfigforme.sh" | bash
+curl -fsSL headcrab.pages.dev/config | bash
 ```
 
 Then Copy The Section Of What The Notification Error Is When You Have Steam Open.
