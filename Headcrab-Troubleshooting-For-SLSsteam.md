@@ -76,10 +76,6 @@ Config Error "Missing GameStatus"
 IdleStatus:
   AppId: 0
   Title: ""
-
-UnownedStatus:
-  AppId: 0
-  Title: ""
 ```
 Config Error "Missing GameTitles"
 ```
