@@ -1,4 +1,8 @@
+if you see this 
+
 (1)deck@steamdeck
+
+do this
 ```
 kate ~/.bashrc
 ```
