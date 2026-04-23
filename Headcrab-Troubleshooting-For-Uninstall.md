@@ -1,7 +1,7 @@
 ## How To Uninstall Headcrab
 * Exit Out Of Steam Then Run This.
-```
-curl -fsSL "https://raw.githubusercontent.com/Deadboy666/h3adcr-b/refs/heads/main/reset2vanilla.sh" | bash
+```bash
+curl -fsSL headcrab.pages.dev/reset | bash
 ```
 
 * Then Reopen Steam And The Client Will Revert Back To Normal.
