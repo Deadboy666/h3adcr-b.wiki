@@ -77,13 +77,11 @@ IdleStatus:
   AppId: 0
   Title: ""
 ```
-Config Error "Missing GameTitles"
+Config Error "Issues during config loading encountered! Missing key(s)"
 ```
 #Override game titles. Only works with owned appIds! For injected appIds use either UnownedStatus or combine them with FakeAppIds
 GameTitles:
-```
-Config Error "Issues during config loading encountered! Missing key(s)"
-```
+
 #Override purchase time stamps
 SubscriptionTimestamps:
 ```
