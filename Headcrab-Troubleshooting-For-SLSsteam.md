@@ -95,7 +95,7 @@ FakeWalletBalance: 0
 ```
 Config Error "Missing Cloud Disable"
 ```
-DisableCloud: yes
+DisableCloud: no
 ```
 
 
