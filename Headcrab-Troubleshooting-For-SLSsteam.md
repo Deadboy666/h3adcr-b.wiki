@@ -93,7 +93,7 @@ FakeEmail: ""
 #Changes your wallet's balance clientsidedly. 0 to turn off
 FakeWalletBalance: 0
 ```
-Config Error "Missing Cloud Disable"
+Config Error "Missing Keys"
 ```
 DisableCloud: no
 ```
