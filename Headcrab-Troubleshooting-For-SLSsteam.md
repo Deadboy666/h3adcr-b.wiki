@@ -95,7 +95,7 @@ FakeWalletBalance: 0
 ```
 Config Error "Missing Keys"
 ```
-DisableCloud: no
+DisableCloud: yes
 ```
 
 
