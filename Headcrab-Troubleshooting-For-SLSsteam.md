@@ -79,6 +79,7 @@ IdleStatus:
   AppId: 0
   Title: ""
 ```
+```
 #Changes your account's E-Mail clientsided. Leave blank to disable
 FakeEmail: ""
 
