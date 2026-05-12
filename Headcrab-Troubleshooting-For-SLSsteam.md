@@ -70,7 +70,8 @@ curl -fsSL headcrab.pages.dev/config | bash
 
 Then match the section to find what would be missing in the config. 
 
-In A New Line Then Save Your Changes And Restart Steam.
+Paste the missing section in a newline in your config to update it fixing the error.
+Finally restart steam for it to return to normal.
 
 Config Error "Issues during config loading encountered! Missing key(s)"
 ```
