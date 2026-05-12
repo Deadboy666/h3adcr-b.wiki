@@ -72,14 +72,12 @@ Then Copy The Section Of What The Notification Error Is When You Have Steam Open
 
 In A New Line Then Save Your Changes And Restart Steam.
 
-Config Error "Missing GameStatus"
+Config Error "Issues during config loading encountered! Missing key(s)"
 ```
 #Custom ingame statuses. Set AppId to 0 to disable
 IdleStatus:
   AppId: 0
   Title: ""
-```
-Config Error "Issues during config loading encountered! Missing key(s)"
 ```
 #Changes your account's E-Mail clientsided. Leave blank to disable
 FakeEmail: ""
