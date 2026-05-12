@@ -63,15 +63,15 @@ sed -i "s/^NotifyInit:.*/NotifyInit: no/" config.yaml
 sed -i "s/^NotifyInit:.*/NotifyInit: yes/" config.yaml
 ```
 ## Missing Config Options.
-First Open Your SLSsteam config.yaml With The Command Below.
+* First Open Your SLSsteam config.yaml With The Command Below.
 ```bash
 curl -fsSL headcrab.pages.dev/config | bash
 ```
 
-Then match the section to find what would be missing in the config. 
+* Then match the section to find what would be missing in the config. 
 
-Paste the missing section in a newline in your config to update it fixing the error.
-Finally save the config.yaml restart steam.
+* Paste the missing section in a newline in your config to update it fixing the error.
+* Finally save the config.yaml restart steam.
 
 Config Error "Issues during config loading encountered! Missing key(s)"
 ```
