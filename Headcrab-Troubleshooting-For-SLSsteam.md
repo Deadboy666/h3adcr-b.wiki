@@ -15,11 +15,11 @@ curl -fsSL "https://raw.githubusercontent.com/Deadboy666/plzfindmyconfigforme/re
   
   * * First Navigate To Your SLSsteam config folder
 
-**FlatpakConfigDirectory** 
+**FlatpakConfigDirectory:** For Flatpak Steam Installations.
 ```
 cd ~/.var/app/com.valvesoftware.Steam/.config/SLSsteam/
 ```
-**NativeConfigDirectory** For Native Steam Installations.
+**NativeConfigDirectory:** For Native Steam Installations.
 ```
 cd ~/.config/SLSsteam/
 ```
