@@ -1,4 +1,3 @@
-Welcome to the h3adcr-b wiki!
 
 Here will be a guide to Troubleshoot various issues you may experience.
 
