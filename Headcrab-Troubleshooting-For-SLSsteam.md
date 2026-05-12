@@ -86,10 +86,12 @@ FakeEmail: ""
 
 #Changes your wallet's balance clientsidedly. 0 to turn off
 FakeWalletBalance: 0
-
+```
+```
 #Override game titles. Only works with owned appIds! For injected appIds combine them with FakeAppIds.
 GameTitles:
-
+```
+```
 #Override purchase time stamps added in SLSsteam-(20260408184420)
 SubscriptionTimestamps:
 
