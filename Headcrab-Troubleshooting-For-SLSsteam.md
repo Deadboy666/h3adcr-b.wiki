@@ -68,7 +68,7 @@ First Open Your SLSsteam config.yaml With The Command Below.
 curl -fsSL headcrab.pages.dev/config | bash
 ```
 
-Then Copy The Section Of What The Notification Error Is When You Have Steam Open.
+Then match the section to find what would be missing in the config. 
 
 In A New Line Then Save Your Changes And Restart Steam.
 
