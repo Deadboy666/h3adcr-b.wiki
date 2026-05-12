@@ -21,9 +21,9 @@ cd ~/.var/app/com.valvesoftware.Steam/.config/SLSsteam/
 ```
 **NativeConfigDirectory:** For Native Steam Installations.
 ```
-* * Once you have found where your config is located you can use the edit config section.
 cd ~/.config/SLSsteam/
 ```
+* * Once you have found where your config is located you can use the edit config section.
 ## Editing The Config.
 
 **SafeMode:**
