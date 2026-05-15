@@ -97,7 +97,7 @@ SubscriptionTimestamps:
 ```
 ```
 #Disable Cloud saves set to no if using CloudRedirect added in SLSsteam-(20260509200917)
-DisableCloud: yes
+DisableCloud: no
 ```
 
 
