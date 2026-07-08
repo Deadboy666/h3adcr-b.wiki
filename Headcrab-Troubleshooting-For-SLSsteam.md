@@ -99,6 +99,14 @@ SubscriptionTimestamps:
 #Disable Cloud saves set to no if using CloudRedirect added in SLSsteam-(20260509200917)
 DisableCloud: yes
 ```
+```
+#Automatically grab Achievement schemas from Steams CDN which makes them always up to date
+#Slows down game's loading page the first time you click them
+#If you don't want this set it to 0 and use tools/schema-grabber instead to grab them outside of steam
+#to get the achievement schemas. Doing so will revert to the previous behaviour of falling back to
+#the offline cache (appcache/stats) when a GetUserStats request fails
+MaxSchemaTries: 10
+```
 
 
 
