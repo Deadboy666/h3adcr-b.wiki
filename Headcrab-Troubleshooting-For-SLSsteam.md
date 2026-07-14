@@ -107,7 +107,12 @@ DisableCloud: yes
 #the offline cache (appcache/stats) when a GetUserStats request fails
 MaxSchemaTries: 10
 ```
-
+```
+#Disable updates for AppIds on AdditionalApps
+#Only works for unowned games, since those do not get any depots from CUserAppManager::BuildDepotDependency.
+#For owned games use ManifestIds
+DisableUpdates: yes
+```
 
 
 
