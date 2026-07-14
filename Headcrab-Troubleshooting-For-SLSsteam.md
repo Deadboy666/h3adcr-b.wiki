@@ -133,7 +133,7 @@ curl -fsSL headcrab.pages.dev/config | bash
 - Once your config is open in your default texteditor we can proceed to the next step.
 - Step2: Finding the appid of the game you want to spacewar.
 - Find Your Game on Steamdb, and copy the appid.
-ex. https://steamdb.info/app/480/depots/
+ex. https://steamdb.info/app/480/
 
 - Now for this we will have a example for this one we will be using spacewar.
 - In your config.yaml look for FakeAppIds: Section.
