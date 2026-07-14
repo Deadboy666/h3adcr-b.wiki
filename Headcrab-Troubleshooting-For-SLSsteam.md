@@ -108,6 +108,14 @@ DisableCloud: yes
 MaxSchemaTries: 10
 ```
 ```
+#Override Depot manifest IDs
+#Use this to download older game versions or to lock a game to a specific version
+ManifestIds:
+
+#Never download these depots
+DepotBlacklist:
+```
+```
 #Disable updates for AppIds on AdditionalApps
 #Only works for unowned games, since those do not get any depots from CUserAppManager::BuildDepotDependency.
 #For owned games use ManifestIds
