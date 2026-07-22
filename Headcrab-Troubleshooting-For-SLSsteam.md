@@ -121,6 +121,10 @@ DepotBlacklist:
 #For owned games use ManifestIds
 DisableUpdates: yes
 ```
+```
+#Dump all used IClientInterfaceMaps
+DumpClientInterfaces: no
+```
 ## Setting Up SLSonline.
 Some games allow for mp sessions by leveraging spacewar.
 
