@@ -125,6 +125,17 @@ DisableUpdates: yes
 #Dump all used IClientInterfaceMaps
 DumpClientInterfaces: no
 ```
+```
+#Overrides your SteamId an app sees. Only needed when the automatic SteamId spoofing
+#fails (some games do call GetSteamId before they request your ticket)
+#Also can be used to workaround locked saves
+#Either set to SteamId or to 0 to use the SteamId in the cached AppOwnershipTicket
+SteamIdOverride:
+```
+```
+#Changes your Persona's Name clientsidedly
+FakeName:
+```
 ## Setting Up SLSonline.
 Some games allow for mp sessions by leveraging spacewar.
 
