@@ -134,7 +134,7 @@ SteamIdOverride:
 ```
 ```
 #Changes your Persona's Name clientsidedly
-FakeName:
+FakeName: ""
 ```
 ## Setting Up SLSonline.
 Some games allow for mp sessions by leveraging spacewar.
