@@ -12,7 +12,9 @@ replace this line
 ```
 with this
 ```
-[[ $- != *i* ]] && return || true
+if [[ $- != *i* ]]; then 
+    return
+fi
 ```
 then save file and reopen Konsole.
 
