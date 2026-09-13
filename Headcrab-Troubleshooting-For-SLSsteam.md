@@ -7,10 +7,6 @@ cat ~/.SLSsteam.log
 ```
 cat ~/.var/app/com.valvesoftware.Steam/.SLSsteam.log
 ```
-## Using Original Config. *Prevents Headcrab From Overwriting User Settings*
-```
-curl -fsSL "https://raw.githubusercontent.com/Deadboy666/plzfindmyconfigforme/refs/heads/main/headcrabd.sh" | bash
-```
 ## Finding The Config Directory.
   
   * * First Navigate To Your SLSsteam config folder
