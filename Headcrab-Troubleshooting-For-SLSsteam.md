@@ -33,20 +33,6 @@ sed -i "s/^PlayNotOwnedGames:.*/PlayNotOwnedGames: yes/" config.yaml
 ```
 sed -i "s/^PlayNotOwnedGames:.*/PlayNotOwnedGames: no/" config.yaml
 ```
-
-**Notifications:**
-* Enable Notifications (Notifications For SLSsteam Missing Config Entries.)
-```
-sed -i "s/^Notifications:.*/Notifications: yes/" config.yaml
-```
-* Disable SLSloading Notification (Faster Gamemode Loading From Wayland.)
-```
-sed -i "s/^NotifyInit:.*/NotifyInit: no/" config.yaml
-```
-* Enable SLSloading Notification (Shows SLSsteam Loaded Notif* *Hangs On Distros Using Gamescope Session With Pure Wayland*)
-```
-sed -i "s/^NotifyInit:.*/NotifyInit: yes/" config.yaml
-```
 ## Missing Config Options.
 * First Open Your SLSsteam config.yaml With The Command Below.
 ```bash
