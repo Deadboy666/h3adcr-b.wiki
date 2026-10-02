@@ -33,79 +33,10 @@ sed -i "s/^PlayNotOwnedGames:.*/PlayNotOwnedGames: yes/" config.yaml
 ```
 sed -i "s/^PlayNotOwnedGames:.*/PlayNotOwnedGames: no/" config.yaml
 ```
-## Missing Config Options.
+## Editing Your Config.
 * First Open Your SLSsteam config.yaml With The Command Below.
 ```bash
 curl -fsSL headcrab.pages.dev/config | bash
-```
-
-* Then match the section to find what would be missing in the config. 
-
-* Paste the missing section in a newline in your config to update it fixing the error.
-* Finally save the config.yaml restart steam.
-
-Config Error "Issues during config loading encountered! Missing key(s)"
-```
-#Custom ingame statuses. Set AppId to 0 to disable
-IdleStatus:
-  AppId: 0
-  Title: ""
-```
-```
-#Changes your account's E-Mail clientsided. Leave blank to disable
-FakeEmail: ""
-
-#Changes your wallet's balance clientsidedly. 0 to turn off
-FakeWalletBalance: 0
-```
-```
-#Override game titles. Only works with owned appIds! For injected appIds combine them with FakeAppIds.
-GameTitles:
-```
-```
-#Override purchase time stamps added in SLSsteam-(20260408184420)
-SubscriptionTimestamps:
-```
-```
-#Disable Cloud saves set to no if using CloudRedirect added in SLSsteam-(20260509200917)
-DisableCloud: yes
-```
-```
-#Automatically grab Achievement schemas from Steams CDN which makes them always up to date
-#Slows down game's loading page the first time you click them
-#If you don't want this set it to 0 and use tools/schema-grabber instead to grab them outside of steam
-#to get the achievement schemas. Doing so will revert to the previous behaviour of falling back to
-#the offline cache (appcache/stats) when a GetUserStats request fails
-MaxSchemaTries: 10
-```
-```
-#Override Depot manifest IDs
-#Use this to download older game versions or to lock a game to a specific version
-ManifestIds:
-
-#Never download these depots
-DepotBlacklist:
-```
-```
-#Disable updates for AppIds on AdditionalApps
-#Only works for unowned games, since those do not get any depots from CUserAppManager::BuildDepotDependency.
-#For owned games use ManifestIds
-DisableUpdates: yes
-```
-```
-#Dump all used IClientInterfaceMaps
-DumpClientInterfaces: no
-```
-```
-#Overrides your SteamId an app sees. Only needed when the automatic SteamId spoofing
-#fails (some games do call GetSteamId before they request your ticket)
-#Also can be used to workaround locked saves
-#Either set to SteamId or to 0 to use the SteamId in the cached AppOwnershipTicket
-SteamIdOverride:
-```
-```
-#Changes your Persona's Name clientsidedly
-FakeName: ""
 ```
 ## Setting Up SLSonline.
 Some games allow for mp sessions by leveraging spacewar.
