@@ -23,20 +23,9 @@ cd ~/.config/SLSsteam/
 
 ## Editing The Config.
 
-**SafeMode:**
-
-* Enable SafeMode (Default Behavior For H3adcr-b.)
-```
-sed -i "s/^SafeMode:.*/SafeMode: yes/" config.yaml
-``` 
-
-* Disable SafeMode (Dont Do This For Atomic/Steamos Like Distros.)
-```
-sed -i "s/^SafeMode:.*/SafeMode: no/" config.yaml
-```
 
 **PlayNotOwnedGames:**
-* Enable PNOG (May Have A SideEffect Of Showing Extra Games Default Behavior In Headcrab.)
+* Enable PNOG (rip)
 ```
 sed -i "s/^PlayNotOwnedGames:.*/PlayNotOwnedGames: yes/" config.yaml
 ```
