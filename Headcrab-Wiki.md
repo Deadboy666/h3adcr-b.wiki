@@ -11,7 +11,7 @@ https://github.com/Deadboy666/h3adcr-b/wiki/Headcrab-Troubleshooting-For-SLSstea
 
 - Client Troubleshooting. ex.missmatched client issues with 3rd party downloaders.
 
-<https://github.com/Deadboy666/h3adcr-b/wiki/Headcrab-Troubleshooting-For-3rd-Party-Downloaders.>
+<https://github.com/Deadboy666/h3adcr-b/wiki/Headcrab-Troubleshooting-For-3rd-Party-Downloaders>
 
 - Uninstalling Headcrab
 
