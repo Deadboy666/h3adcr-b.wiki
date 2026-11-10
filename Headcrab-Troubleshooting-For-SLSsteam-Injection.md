@@ -16,7 +16,9 @@ I would suggest installing to your main Steam Folder for sake of convenience.
 
 Now if you did that, The runtime is installed, Now link the lib to where Steam can see it.
 
-You can paste this command if you installed slr4.0 to the main steam library, If not change the command to where you have slr4.0 installed.
+You can paste this command if you installed slr4.0 to the main steam library.
+
+If not change the command to where you have slr4.0 installed.
 
 ```
 ln -sf ~/.steam/steam/steamapps/common/SteamLinuxRuntime_4/steamrt4_platform_4.0.20261021.265997/files/lib/i386-linux-gnu/libcrypto.so.3 ~/.steam/steam/ubuntu12_32/
