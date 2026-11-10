@@ -4,7 +4,8 @@ ex. CachyOS,Bazzite,Anatase
 
 There is multiple ways to get around this limitation
 
-#First Solution (Linking the 32bit from SLR4.0)
+## First Solution (Linking the 32bit from SLR4.0)
+
 Now In This This Process you are going to first install Steam Linux Runtime 4.0 from this link click the Owned Button and Open the Link.
 
 https://steamdb.info/app/4183110/
@@ -20,6 +21,6 @@ ln -sf ~/.steam/steam/steamapps/common/SteamLinuxRuntime_4/steamrt4_platform_4.0
 ```
 after that restart steam and SLSsteam should Load Properly Now.
 
-#Second Solution (Opting into SteamRT3 and Swapping the libs From the Prerelease)
+## Second Solution (Opting into SteamRT3 and Swapping the libs From the Prerelease)
 
 
