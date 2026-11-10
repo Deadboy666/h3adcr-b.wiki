@@ -1,9 +1,10 @@
-For Bazzite 45/Anatase these Distro's Stopped Shipping libcrypto.so.3 which is a dependency needed by SLSsteam.
+TLDR Linux stable steam client is still 32bit, even tho several distros stopped including the libcrypto.so.3.
 
-The Solution Is Quite Easy Tho Basically You Just Need to Link It from somewhere else.
+ex. CachyOS,Bazzite,Anatase
 
-Luckily Steam Runtime 4.0 Has That Lib Included So You can Just grab it from there.
+There is multiple ways to get around this limitation
 
+##First Solution (Linking the 32bit from SLR4.0)
 Now In This This Process you are going to first install Steam Linux Runtime 4.0 from this link click the Owned Button and Open the Link.
 
 https://steamdb.info/app/4183110/
@@ -18,4 +19,7 @@ You can Paste This command If You Selected Your Main Drive.
 ln -sf ~/.steam/steam/steamapps/common/SteamLinuxRuntime_4/steamrt4_platform_4.0.20261021.265997/files/lib/i386-linux-gnu/libcrypto.so.3 ~/.steam/steam/ubuntu12_32/
 ```
 after that restart steam and SLSsteam should Load Properly Now.
+
+##Second Solution (Opting into SteamRT3 and Swapping the libs From the Prerelease)
+
 
