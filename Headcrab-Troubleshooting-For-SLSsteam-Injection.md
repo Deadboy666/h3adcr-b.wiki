@@ -10,7 +10,9 @@ Now in this process you are going to first install Steam Linux Runtime 4.0 from 
 
 https://steamdb.info/app/4183110/
 
-It will popup a install page like a steam game install, I would suggest installing to your main Steam Folder for sake of convenience.
+It will popup a install page like a steam game install.
+
+I would suggest installing to your main Steam Folder for sake of convenience.
 
 Now if you did that, The runtime is installed, Now link the lib to where Steam can see it.
 
