@@ -26,5 +26,6 @@ ln -sf ~/.steam/steam/steamapps/common/SteamLinuxRuntime_4/steamrt4_platform_4.0
 after that restart steam and SLSsteam should Load Properly Now.
 
 ## Second Solution (Opting into SteamRT3 with The Prerelease)
+* soon
 
 
