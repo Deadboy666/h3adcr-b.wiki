@@ -21,18 +21,6 @@ cd ~/.config/SLSsteam/
 ```
 * * Once you have found where your config is located you can use the edit config section.
 
-## Editing The Config.
-
-
-**PlayNotOwnedGames:**
-* Enable PNOG (rip)
-```
-sed -i "s/^PlayNotOwnedGames:.*/PlayNotOwnedGames: yes/" config.yaml
-```
-* Disable PNOG (Best For 3rd Party Downloaders)
-```
-sed -i "s/^PlayNotOwnedGames:.*/PlayNotOwnedGames: no/" config.yaml
-```
 ## Editing Your Config.
 * First Open Your SLSsteam config.yaml With The Command Below.
 ```bash
