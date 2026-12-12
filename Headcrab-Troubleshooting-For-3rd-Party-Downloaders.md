@@ -1,6 +1,6 @@
 ## Fix A Broken Client Install
 
-* Then Reset The SteamClient: (Unlinks Millennium,Resets Steam Install for now)
+* Then Reset The SteamClient: (Unlinks Millennium,Resets Steam Install)
 
 ```bash
 curl -fsSL "https://runn.i.ng/Deadboy666/h3adcr-b-modul3s/blob/main/reset2vanilla.sh" | bash
