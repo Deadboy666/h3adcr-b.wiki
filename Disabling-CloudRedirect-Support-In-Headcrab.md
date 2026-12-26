@@ -14,5 +14,3 @@ DisableCloud: yes
 save config.
 
 Then Rerun Headcrab Installer And It Will Migrate back to vanilla Headcrab.
-
-- sadly will prolly be deprecated in future h3adcr-b update
